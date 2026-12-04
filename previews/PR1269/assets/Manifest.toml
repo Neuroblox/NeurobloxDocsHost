@@ -2,7 +2,7 @@
 
 julia_version = "1.12.6"
 manifest_format = "2.0"
-project_hash = "a43f33dc0f3a04cb7158d8314ab8fae3d0c9ffc1"
+project_hash = "b65b4f0374936eff9fef998b897a612579c2253e"
 
 [[deps.ADTypes]]
 deps = ["PrecompileTools"]
@@ -2027,7 +2027,7 @@ weakdeps = ["CairoMakie"]
     MakieExtension = "CairoMakie"
 
 [[deps.NeurobloxModels]]
-deps = ["CSV", "NeurobloxPharma", "Pkg", "StableRNGs", "StructArrays", "TOML"]
+deps = ["CSV", "NeurobloxPharma", "StableRNGs", "StructArrays"]
 path = "NeurobloxModels"
 uuid = "def29aa2-0b54-4ea8-8368-28cc97e6c700"
 version = "1.0.0"
